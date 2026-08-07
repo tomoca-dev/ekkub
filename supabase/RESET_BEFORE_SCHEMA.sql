@@ -1,0 +1,23 @@
+-- Destructive reset for development/test projects only.
+drop view if exists public.member_reputation_view cascade;
+drop view if exists public.group_health_view cascade;
+drop table if exists public.audit_logs cascade;
+drop table if exists public.user_settings cascade;
+drop table if exists public.dispute_comments cascade;
+drop table if exists public.notifications cascade;
+drop table if exists public.disputes cascade;
+drop table if exists public.vote_ballots cascade;
+drop table if exists public.votes cascade;
+drop table if exists public.transactions cascade;
+drop table if exists public.payouts cascade;
+drop table if exists public.rotation_positions cascade;
+drop table if exists public.emergency_requests cascade;
+drop table if exists public.bids cascade;
+drop table if exists public.rotation_cycles cascade;
+drop table if exists public.contributions cascade;
+drop table if exists public.contribution_cycles cascade;
+drop table if exists public.join_requests cascade;
+drop table if exists public.group_memberships cascade;
+drop table if exists public.group_rules cascade;
+drop table if exists public.groups cascade;
+drop table if exists public.profiles cascade;

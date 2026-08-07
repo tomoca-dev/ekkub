@@ -1,0 +1,2 @@
+[functions.integration-bridge]
+verify_jwt = false
